@@ -45,8 +45,8 @@ export const recognitions = [
   {
     id: 'rec-1',
     year: '2023 [Placeholder]',
-    title: 'Member, Bar Association of Karnataka [Placeholder]',
-    description: 'Active member of the Karnataka State Bar Council and contributing to continuing legal education programmes. [Placeholder]',
+    title: 'Member, Bar Association of Tamil Nadu [Placeholder]',
+    description: 'Active member of the Bar Council of Tamil Nadu and Puducherry and contributing to continuing legal education programmes. [Placeholder]',
   },
   {
     id: 'rec-2',
@@ -67,13 +67,13 @@ export const publications = [
     id: 'pub-1',
     year: '2022 [Placeholder]',
     title: '"Mediation under the Commercial Courts Act: an assessment" [Placeholder]',
-    description: 'Article contributed to a Karnataka Bar journal examining amendments to the Commercial Courts Act and their implications for pre-institution mediation. [Placeholder]',
+    description: 'Article contributed to a Tamil Nadu Bar journal examining amendments to the Commercial Courts Act and their implications for pre-institution mediation. [Placeholder]',
   },
   {
     id: 'pub-2',
     year: '2021 [Placeholder]',
-    title: 'Speaker, Karnataka Law Society seminar on property registration [Placeholder]',
-    description: 'Addressed practitioners and clients on procedural changes to property registration and stamp duty under Karnataka law. [Placeholder]',
+    title: 'Speaker, Tamil Nadu Law Society seminar on property registration [Placeholder]',
+    description: 'Addressed practitioners and clients on procedural changes to property registration and stamp duty under Tamil Nadu law. [Placeholder]',
   },
   {
     id: 'pub-3',

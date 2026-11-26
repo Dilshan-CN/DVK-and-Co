@@ -11,7 +11,7 @@ export default function Footer({ onDisclaimerOpen }) {
             <span className="footer-wordmark">DVK and Co.</span>
             <address className="footer-address">
               [Office address, Chennai] [Placeholder]<br />
-              Karnataka — 560 001 [Placeholder]
+              Tamil Nadu — 600 001 [Placeholder]
             </address>
           </div>
 

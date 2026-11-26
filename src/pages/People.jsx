@@ -11,7 +11,7 @@ export default function People() {
       <PageHeader
         eyebrow="The firm"
         title="People"
-        subtitle="DVK and Co. is led by a practising advocate with over fifteen years of experience before the courts of Karnataka."
+        subtitle="DVK and Co. is led by a practising advocate with over fifteen years of experience before the courts of Tamil Nadu."
       />
 
       {/* Advocate profile */}
