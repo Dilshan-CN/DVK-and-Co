@@ -1,0 +1,102 @@
+.people-profile-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: var(--space-16);
+  align-items: start;
+}
+
+.people-portrait-wrap {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-8));
+}
+
+.people-portrait {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
+  background-color: var(--stone);
+  display: block;
+}
+
+.people-advocate-name {
+  font-family: var(--font-serif);
+  font-size: var(--h2-section);
+  font-weight: 400;
+  color: var(--navy);
+  letter-spacing: -0.015em;
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.people-designation {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--muted);
+  margin-bottom: var(--space-8);
+}
+
+.people-bio-paras {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-10);
+}
+
+.people-bio-paras p {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+.people-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+  border-top: var(--hairline);
+  padding-top: var(--space-10);
+}
+
+.people-detail-heading {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: var(--space-4);
+}
+
+/* Associates */
+.people-associates-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-8);
+}
+
+@media (max-width: 1100px) {
+  .people-profile-grid {
+    grid-template-columns: 260px 1fr;
+    gap: var(--space-10);
+  }
+}
+
+@media (max-width: 768px) {
+  .people-profile-grid {
+    grid-template-columns: 1fr;
+  }
+  .people-portrait-wrap {
+    position: static;
+    max-width: 280px;
+  }
+  .people-associates-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .people-associates-grid {
+    grid-template-columns: 1fr;
+  }
+}

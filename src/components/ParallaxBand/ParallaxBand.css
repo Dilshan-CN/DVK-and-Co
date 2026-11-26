@@ -1,0 +1,48 @@
+.parallax-band {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  min-height: 300px;
+  overflow: hidden;
+  background-color: var(--ink);
+}
+
+.parallax-band-inner {
+  position: absolute;
+  inset: -40px 0;
+  will-change: transform;
+}
+
+.parallax-band-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.parallax-band-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.parallax-band-quote {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+}
+
+.parallax-band-quote blockquote {
+  max-width: 640px;
+}
+
+.parallax-band-quote blockquote p {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2.5vw, 1.875rem);
+  font-style: italic;
+  color: var(--paper);
+  line-height: 1.4;
+  font-weight: 400;
+}

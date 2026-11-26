@@ -1,0 +1,150 @@
+.appointment-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* Honeypot — visually hidden, not display:none so bots fill it */
+.form-honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.form-group--checkbox {
+  flex-direction: row;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.form-group--checkbox .form-error {
+  flex-basis: 100%;
+}
+
+.form-label {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink);
+}
+.form-label--checkbox {
+  font-weight: 400;
+  flex: 1;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.form-required {
+  color: #c0392b;
+  margin-left: 2px;
+}
+.form-optional {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--rule);
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  border-radius: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color var(--transition-fast);
+}
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235B6168' stroke-width='1.5' fill='none' stroke-linecap='square'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--space-4) center;
+  padding-right: var(--space-10);
+}
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: 2px solid var(--navy);
+  outline-offset: 0;
+  border-color: var(--navy);
+}
+.form-input--error,
+.form-select.form-input--error {
+  border-color: #c0392b;
+}
+
+.form-checkbox {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: var(--navy);
+}
+
+.form-hint {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+.form-error {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  color: #c0392b;
+}
+
+.form-submit-error {
+  padding: var(--space-4);
+  border: 1px solid #c0392b;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--ink);
+}
+.form-submit-error a {
+  color: var(--navy);
+}
+
+.form-submit {
+  align-self: flex-start;
+  min-width: 200px;
+  text-align: center;
+}
+.form-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Confirmation */
+.form-confirmation {
+  padding: var(--space-10) 0;
+}
+.form-confirmation-title {
+  font-family: var(--font-serif);
+  font-size: var(--h2-section);
+  font-weight: 400;
+  color: var(--navy);
+  margin-bottom: var(--space-4);
+}
+.form-confirmation p {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  color: var(--ink);
+  line-height: 1.6;
+}

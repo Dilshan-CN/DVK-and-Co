@@ -1,0 +1,114 @@
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-16);
+  align-items: start;
+}
+
+/* ── Left nav ───────────────────────────────────────────────── */
+.capabilities-nav {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-8));
+}
+
+.capabilities-nav-list {
+  border-top: var(--hairline);
+}
+
+.capabilities-nav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-block: var(--space-4);
+  border: none;
+  border-bottom: var(--hairline);
+  background: none;
+  cursor: pointer;
+  text-align: left;
+  color: var(--muted);
+  transition: color var(--transition-fast);
+}
+.capabilities-nav-btn:hover {
+  color: var(--navy);
+}
+.capabilities-nav-btn--active {
+  color: var(--navy);
+}
+
+.capabilities-nav-title {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 400;
+}
+.capabilities-nav-btn--active .capabilities-nav-title {
+  font-weight: 600;
+}
+
+.capabilities-nav-arrow {
+  font-size: var(--text-sm);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+.capabilities-nav-btn--active .capabilities-nav-arrow,
+.capabilities-nav-btn:hover .capabilities-nav-arrow {
+  opacity: 1;
+}
+
+/* ── Right detail ───────────────────────────────────────────── */
+.capabilities-detail-title {
+  font-family: var(--font-serif);
+  font-size: var(--h2-section);
+  font-weight: 400;
+  color: var(--navy);
+  letter-spacing: -0.015em;
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.capabilities-detail-short {
+  font-family: var(--font-sans);
+  font-size: var(--text-lg);
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.capabilities-detail-rule {
+  margin-block: var(--space-8);
+}
+
+.capabilities-detail-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.capabilities-detail-body p {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+  .capabilities-nav {
+    position: static;
+  }
+  .capabilities-nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    border: none;
+  }
+  .capabilities-nav-btn {
+    border: var(--hairline);
+    padding: var(--space-2) var(--space-4);
+    width: auto;
+  }
+  .capabilities-nav-arrow {
+    display: none;
+  }
+}

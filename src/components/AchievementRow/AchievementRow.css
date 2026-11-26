@@ -1,0 +1,41 @@
+.achievement-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: var(--space-6);
+  align-items: start;
+  padding-block: var(--space-5);
+  border-top: var(--hairline);
+}
+.achievement-row:last-child {
+  border-bottom: var(--hairline);
+}
+
+.achievement-year {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--muted);
+  padding-top: 2px;
+  flex-shrink: 0;
+}
+
+.achievement-title {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: var(--space-1);
+}
+
+.achievement-desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 540px) {
+  .achievement-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+}
