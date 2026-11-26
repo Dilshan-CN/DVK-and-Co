@@ -20,7 +20,7 @@ export const advocate = {
     'She is known for a measured, analytical approach to complex matters and a commitment to clear client communication at every stage of a case.',
     'The firm accepts instructions on a direct basis from individual and corporate clients. All consultations are by appointment.',
   ],
-  photo: '/src/assets/images/portrait-placeholder.jpg',
+  photo: '/images/portrait-placeholder.jpg',
   photoAlt: 'Portrait of Kavitha, Advocate [Placeholder]',
 };
 
@@ -29,21 +29,21 @@ export const associates = [
     id: 'assoc-1',
     name: 'Priya Nair [Placeholder]',
     designation: 'Associate Advocate',
-    photo: '/src/assets/images/portrait-placeholder.jpg',
+    photo: '/images/portrait-placeholder.jpg',
     photoAlt: 'Portrait of Priya Nair, Associate Advocate [Placeholder]',
   },
   {
     id: 'assoc-2',
     name: 'Rahul Shetty [Placeholder]',
     designation: 'Associate Advocate',
-    photo: '/src/assets/images/portrait-placeholder.jpg',
+    photo: '/images/portrait-placeholder.jpg',
     photoAlt: 'Portrait of Rahul Shetty, Associate Advocate [Placeholder]',
   },
   {
     id: 'assoc-3',
     name: 'Ananya Krishnamurthy [Placeholder]',
     designation: 'Associate Advocate',
-    photo: '/src/assets/images/portrait-placeholder.jpg',
+    photo: '/images/portrait-placeholder.jpg',
     photoAlt: 'Portrait of Ananya Krishnamurthy, Associate Advocate [Placeholder]',
   },
 ];
